@@ -2,7 +2,7 @@
 title: Ayuda de GymLog
 ---
 
-GymLog es una app de iPhone para guardar tu plan de gimnasio y apuntar tus kilos y series.
+GymLog es una app de iPhone y Android para guardar tu plan de gimnasio y apuntar tus kilos y series.
 
 ## Contacto
 
@@ -16,7 +16,7 @@ GymLog es una app de iPhone para guardar tu plan de gimnasio y apuntar tus kilos
 
 **GymLog no acepta mi plan.** El mensaje dice qué campo falla. Pásale ese mensaje a tu IA para que lo corrija y vuelve a pegarlo.
 
-**¿Cómo guardo mis datos o los paso a otro iPhone?** En **Perfil → Copia** puedes exportar una copia e importarla después.
+**¿Cómo guardo mis datos o los paso a otro móvil?** En **Perfil → Copia** puedes exportar una copia e importarla después.
 
 ## Privacidad
 
